@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "network",
+    "message": "无法连接对照服务",
+    "retryable": true
+  }
+}

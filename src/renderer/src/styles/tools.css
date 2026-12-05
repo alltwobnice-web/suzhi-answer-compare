@@ -1,0 +1,107 @@
+/* ============ graph size panel (SizePanel.tsx) ============ */
+.sb-item.on{color:var(--ink)}
+.sz-scrim{position:fixed;inset:0;z-index:70;display:grid;place-items:center;background:var(--scrim);animation:fadeIn .15s}
+.sz-pop{width:min(880px,calc(100vw - 48px));max-height:calc(100vh - 96px);display:flex;flex-direction:column;border-radius:16px;background:var(--paper);box-shadow:var(--shadow-3),0 0 0 1px var(--line);outline:0;animation:pop .18s var(--ease-out)}
+.sz-h{display:flex;align-items:center;gap:6px;padding:14px 12px 12px 22px;border-bottom:1px solid var(--line)}
+.sz-h>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.sz-h b{font-size:15px;font-weight:700}
+.sz-h small{font-size:11.5px;color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sz-b{min-height:0;padding:18px 22px 22px}
+.sz-wait{margin:0;color:var(--ink-3)}
+.sz-base{display:flex;align-items:center;gap:8px;margin:0 0 14px;padding:8px 12px;border-radius:9px;background:var(--paper-2);box-shadow:inset 0 0 0 1px var(--line);font-size:12px;color:var(--ink-2)}
+.sz-base .mono{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11.5px}
+.sz-hero{padding-bottom:18px;border-bottom:1px solid var(--line)}
+.sz-big{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+/* the headline figure: proportional digits, same sans as the rest */
+.sz-fig{font:700 44px/1.1 var(--sans);letter-spacing:-.01em;color:var(--ink)}
+.sz-unit{font-size:13px;color:var(--ink-2)}
+.sz-meter{height:10px;margin-top:14px;border-radius:999px;background:var(--meter-track);overflow:hidden}
+.sz-meter i{display:block;height:100%;border-radius:999px;background:var(--meter);transition:width .5s var(--ease-out)}
+.sz-meter i.over{background:var(--bad)}
+.sz-scale{display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:11.5px;color:var(--ink-2)}
+.sz-facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:12.5px;color:var(--ink-2)}
+.sz-facts b{font-weight:650;color:var(--ink)}
+.sz-note{margin:10px 0 0;font-size:11.5px;line-height:1.7;color:var(--ink-3)}
+.sz-sec{margin-top:22px}
+.sz-sec h3{display:flex;align-items:baseline;gap:10px;margin:0 0 8px;font-size:13.5px;font-weight:700}
+.sz-sec h3 .aside{font-size:11.5px;font-weight:400;color:var(--ink-3)}
+.sz-sort{display:flex;gap:2px;margin-left:auto;padding:2px;border-radius:8px;background:var(--paper-3)}
+.sz-sort button{height:24px;padding:0 9px;border-radius:6px;font-size:11.5px;font-weight:500;color:var(--ink-2)}
+.sz-sort button.on{background:var(--paper);color:var(--ink);box-shadow:var(--shadow-1)}
+.sz-t{width:100%;border-collapse:collapse;font-size:12.5px}
+.sz-t th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;font-size:11px;font-weight:600;color:var(--ink-3);white-space:nowrap}
+.sz-t td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.sz-t .r{text-align:right;white-space:nowrap}
+.sz-t .w{width:32%;white-space:nowrap}
+.sz-t tr.hot td{background:var(--paper-2)}
+.sz-k{font-weight:600;color:var(--ink)}
+.sz-raw{margin-left:8px;font-size:11px;color:var(--ink-3)}
+/* one series: a thin bar in the row, the value beside it in text */
+.sz-bar{display:inline-block;width:calc(100% - 58px);height:6px;margin-right:8px;border-radius:999px;background:var(--paper-3);overflow:hidden;vertical-align:middle}
+.sz-bar i{display:block;height:100%;border-radius:0 4px 4px 0;background:var(--meter)}
+.sz-d{margin-left:6px;font-size:11.5px;color:var(--ink-2);white-space:nowrap}
+.sz-d.up{color:var(--gap)}
+.sz-d.down{color:var(--ok)}
+.sz-split{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.sz-split>div{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:10px;background:var(--paper-2);box-shadow:inset 0 0 0 1px var(--line)}
+.sz-fig2{font:700 24px/1.1 var(--sans);color:var(--ink)}
+.sz-split span{font-size:12px;line-height:1.6;color:var(--ink-2)}
+
+/* ============ evidence notebook: pins on card lines (BrowseCards.tsx) ============ */
+.pin{flex:none;width:24px;height:24px;display:grid;place-items:center;margin:-2px -6px 0 -4px;border-radius:6px;color:var(--ink-3);opacity:0;transition:opacity .15s,color .15s,background .15s}
+.pin .i{width:14px;height:14px}
+.ln:hover>.pin,.rel:hover>.pin,.cnode:hover>.pin,.src-w:hover>.pin,.pin:focus-visible,.pin.on{opacity:1}
+.pin:hover{background:var(--paper-3);color:var(--ink)}
+.pin.on{color:var(--ink-2)}
+.pin.on .i{fill:currentColor}
+.src-w{position:relative}
+.src-w .src{padding-right:44px}
+.src-w>.pin{position:absolute;top:7px;right:8px;margin:0}
+.nb-btn .n{margin-left:2px;padding:2px 6px;border-radius:999px;background:var(--paper-3);font:600 10.5px/1 var(--sans);color:var(--ink-2)}
+.nb-btn.on{background:var(--paper-3);color:var(--ink)}
+
+/* ============ evidence notebook drawer (Notebook.tsx) ============ */
+.nb{position:fixed;z-index:55;top:58px;right:12px;bottom:40px;width:440px;max-width:calc(100vw - 24px);display:flex;flex-direction:column;border-radius:16px;animation:nbIn .28s var(--ease-out)}
+@keyframes nbIn{from{opacity:0;transform:translateX(24px)}}
+.nb-h{display:flex;align-items:flex-start;gap:10px;padding:14px 10px 11px 18px;border-bottom:1px solid var(--line)}
+.nb-h>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.nb-h b{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700}
+.nb-h .n{padding:3px 7px;border-radius:999px;background:var(--paper-3);font:600 10.5px/1 var(--sans);color:var(--ink-2)}
+.nb-h small{font-size:11.5px;color:var(--ink-3)}
+.nb-err{margin:10px 12px 0}
+.nb-b{flex:1;min-height:0;padding:10px 12px}
+.nb-empty{display:flex;flex-direction:column;align-items:center;gap:8px;padding:44px 24px;text-align:center;font-size:12.5px;line-height:1.7;color:var(--ink-2)}
+.nb-empty .i{width:28px;height:28px;color:var(--ink-3)}
+.nb-empty p{margin:0}
+.nb-item{padding:12px 12px 10px;border-radius:12px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line)}
+.nb-item+.nb-item{margin-top:10px}
+.nb-top{display:flex;align-items:flex-start;gap:6px}
+.nb-card{flex:1;min-width:0;display:flex;align-items:baseline;gap:6px;text-align:left;font-size:12.5px;font-weight:650;color:var(--ink)}
+.nb-card:hover .nb-title{text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
+.nb-kind{flex:none;font-size:11px;font-weight:600;color:var(--ink-3)}
+.nb-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.nb-acts{display:flex;flex:none;margin:-6px -6px 0 0}
+.nb-acts .icon-btn{width:26px;height:26px}
+.nb-acts .i{width:14px;height:14px}
+.i.flip{transform:rotate(180deg)}
+.nb-sec{display:flex;align-items:center;gap:6px;margin-top:2px;font-size:11.5px;color:var(--ink-3)}
+.nb-sec .tag{height:18px;font-size:11px}
+.nb-text{margin:8px 0 0;font-size:13px;line-height:1.65;color:var(--ink);overflow-wrap:anywhere}
+.nb-text .tag{height:18px;margin-left:6px;font-size:11px;vertical-align:1px}
+.nb-date{margin-right:8px;font:500 12px var(--mono);color:var(--ink-2)}
+.nb-sub{margin:2px 0 0;font-size:12px;line-height:1.6;color:var(--ink-2)}
+.nb-srcs{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.nb-src{display:flex;flex-direction:column;gap:3px;padding:7px 9px;border-radius:8px;background:var(--paper-2);text-align:left;transition:background .15s}
+.nb-src:hover:not(:disabled){background:var(--paper-3)}
+.nb-src:disabled{cursor:default}
+.nb-loc{display:flex;align-items:center;gap:6px;min-width:0;font-size:11.5px;color:var(--ink-2)}
+.nb-file{max-width:55%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;color:var(--ink)}
+.nb-cite{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nb-q{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:12px;line-height:1.6;color:var(--ink-2)}
+.nb-none{font-size:11.5px;color:var(--ink-3)}
+.nb-note{display:block;width:100%;margin-top:8px;padding:7px 9px;border:0;border-radius:8px;background:var(--paper-2);box-shadow:inset 0 0 0 1px var(--line);font:12.5px/1.6 var(--sans);color:var(--ink);resize:vertical}
+.nb-note:focus{outline:0;box-shadow:inset 0 0 0 1.5px var(--ink-3)}
+.nb-note::placeholder{color:var(--ink-3)}
+.nb-f{display:flex;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.nb-f .grow{flex:1}
+.nb-ask{flex:1;font-size:12px;color:var(--ink-2)}

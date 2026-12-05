@@ -1,0 +1,16 @@
+node_modules/
+out/
+dist/
+resources/python/
+resources/backend/
+resources/*.lock.json
+!resources/python.pin.json
+verification/*/work/
+*.log
+
+# Test-run outputs (screenshots, packaged copies); kept on disk, not versioned
+verification/
+
+/server/zhihu-compare/dist-deploy/
+/server/zhihu-compare/dist-deploy.zip
+/server/zhihu-compare/.dist-deploy.tmp/

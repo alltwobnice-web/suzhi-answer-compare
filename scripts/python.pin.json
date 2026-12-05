@@ -1,0 +1,7 @@
+{
+  "version": "3.13.15",
+  "url": "https://www.python.org/ftp/python/3.13.15/python-3.13.15-embed-amd64.zip",
+  "sha256": "d1f04d990aee1253d8569e8e5104e30fa9f5fa830899f14843448872d936a2cf",
+  "sha256_source": "https://www.python.org/downloads/release/python-31315/ (Windows embeddable package (64-bit), checked 2026-09-29)",
+  "note": "Standard-library-only backend; the embeddable build runs isolated through python313._pth, so user PYTHONPATH/PYTHONHOME cannot leak in."
+}

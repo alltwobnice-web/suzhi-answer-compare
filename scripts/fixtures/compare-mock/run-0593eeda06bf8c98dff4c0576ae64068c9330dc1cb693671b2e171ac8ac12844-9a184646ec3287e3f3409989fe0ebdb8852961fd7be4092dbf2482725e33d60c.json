@@ -1,0 +1,62 @@
+{
+  "contract": "suzhi-compare/1",
+  "key": "9fad1e898c489525c92fbe64e7ee95759e9b9c39496c68abd764388454bda245",
+  "createdAt": "2026-12-01T12:00:00Z",
+  "cached": false,
+  "a": {
+    "kind": "self_written",
+    "fingerprint": "0593eeda06bf8c98dff4c0576ae64068c9330dc1cb693671b2e171ac8ac12844"
+  },
+  "b": {
+    "kind": "self_written",
+    "fingerprint": "9a184646ec3287e3f3409989fe0ebdb8852961fd7be4092dbf2482725e33d60c"
+  },
+  "model": {
+    "provider": "glm",
+    "id": "离线夹具",
+    "version": "mock-2026-12-01"
+  },
+  "configVersion": "mock-1",
+  "cards": [
+    {
+      "id": "c1",
+      "issue": "什么时候开始做项目？",
+      "relation": "insufficient",
+      "why": "乙只回忆了学习经历。",
+      "a": {
+        "addressed": true,
+        "claim": "先练排错，再开始项目。",
+        "scope": [
+          "零基础新生"
+        ],
+        "conditions": [
+          "能读懂报错"
+        ],
+        "quotes": [
+          {
+            "side": "A",
+            "para": 1,
+            "start": 9,
+            "end": 22,
+            "text": "先练到能读懂报错，再做项目"
+          }
+        ]
+      },
+      "b": {
+        "addressed": false,
+        "claim": "",
+        "scope": [],
+        "conditions": [],
+        "quotes": []
+      },
+      "gaps": [
+        {
+          "side": "B",
+          "code": "side_silent",
+          "detail": "乙没有讨论起步顺序。"
+        }
+      ],
+      "status": "verified"
+    }
+  ]
+}

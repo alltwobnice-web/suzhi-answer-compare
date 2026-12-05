@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "你是文本对照助手。只依据用户给出的两段文字作答，不检索，不补充外部信息，不给出链接。只输出一个 JSON 对象，不要 Markdown 代码块，不要其他文字。"
+  },
+  {
+    "role": "user",
+    "content": "下面是两篇回答，段落已编号。\n【回答甲】\n[A1] 我先记下水温。\n[A2] 再记录时间。\n【回答乙】（平台提供的摘要，可能被截断。未出现的内容不要推测。）\n[B1] 我会同时记录水温和时间。\n\n先分析，后判定。按 JSON 的字段顺序作答：\nanalysis：用 3–6 句话写出两篇回答针对的核心问题，甲、乙作者本人各自的结论（不是转述的观点），各自针对的对象和依赖的前提，以及双方是否都就核心问题表了态。\ncore_relation：根据 analysis 判断双方在核心问题上的关系；没有可比较的议题时填 insufficient。\ncards：可以比较的具体议题，最多 5 个。第一张卡写核心问题上的分歧或共识，它的 relation 必须与 core_relation 相同。每个议题只比较一个具体主张，没有可比较的议题时返回空的 cards 数组。每张卡先写双方的主张，再写理由和关系。\n分别写出甲、乙的主张、适用对象（scope，如起点、人群、目标）、依赖的前提（conditions），并给出支持主张的原文引文。原文未说明的对象或前提用空数组。\n区分作者本人的主张和转述的观点。“有人说”“导师认为”“网上常说”等转述，只有作者自己表示赞同时才算作者的主张。注意否定和让步：“不是说不要 X，而是 Y”的主张是 Y。\ncore_relation 和 relation 只能取 agree（结论一致）、different_conditions（结论看似不同但适用对象或前提不同）、same_condition_conflict（同样对象和前提下建议相反）、insufficient（材料不足，至少一方未就此表态或无法确定关系）。\n某一方未就议题表态时，addressed 为 false，claim 为空字符串，quotes 为空数组。\n引文 text 必须从对应段落逐字复制，长度 6–40 字。para 使用从 1 起的段号，[A1] 写 1，[B2] 写 2。\nJSON 格式：{\"analysis\":\"\",\"core_relation\":\"\",\"cards\":[{\"issue\":\"\",\"a\":{\"addressed\":true,\"claim\":\"\",\"scope\":[],\"conditions\":[],\"quotes\":[{\"para\":1,\"text\":\"\"}]},\"b\":{\"addressed\":true,\"claim\":\"\",\"scope\":[],\"conditions\":[],\"quotes\":[{\"para\":1,\"text\":\"\"}]},\"why\":\"一句话理由\",\"relation\":\"\"}]}"
+  }
+]

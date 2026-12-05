@@ -1,0 +1,66 @@
+{
+  "contract": "suzhi-compare/1",
+  "key": "3c581543ca10610e7e9ecbe1f76d6d7c9affc28bf44a3f4f592a051fc43c68f1",
+  "createdAt": "2026-12-01T12:00:00Z",
+  "cached": false,
+  "a": {
+    "kind": "self_written",
+    "fingerprint": "0593eeda06bf8c98dff4c0576ae64068c9330dc1cb693671b2e171ac8ac12844"
+  },
+  "b": {
+    "kind": "self_written",
+    "fingerprint": "1473ec2b9bb4f7b1dcfd47259d903b753a910f22344d0835ea1276fec339273a"
+  },
+  "model": {
+    "provider": "glm",
+    "id": "离线夹具",
+    "version": "mock-2026-12-01"
+  },
+  "configVersion": "mock-1",
+  "cards": [
+    {
+      "id": "c1",
+      "issue": "什么时候开始做项目？",
+      "relation": "same_condition_conflict",
+      "why": "对同样的零基础学习者，起步顺序不同。",
+      "a": {
+        "addressed": true,
+        "claim": "先练排错，再开始项目。",
+        "scope": [
+          "零基础新生"
+        ],
+        "conditions": [
+          "能读懂报错"
+        ],
+        "quotes": [
+          {
+            "side": "A",
+            "para": 1,
+            "start": 9,
+            "end": 22,
+            "text": "先练到能读懂报错，再做项目"
+          }
+        ]
+      },
+      "b": {
+        "addressed": true,
+        "claim": "从第一天的小项目入门。",
+        "scope": [
+          "零基础新手"
+        ],
+        "conditions": [],
+        "quotes": [
+          {
+            "side": "B",
+            "para": 0,
+            "start": 13,
+            "end": 29,
+            "text": "完全零基础也应该第一天直接做项目"
+          }
+        ]
+      },
+      "gaps": [],
+      "status": "verified"
+    }
+  ]
+}

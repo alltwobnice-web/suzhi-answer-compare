@@ -1,0 +1,92 @@
+.cmp-home {
+  display: flex; align-items: center; gap: 14px; width: 100%; padding: 18px 20px; margin-bottom: 26px;
+  border: 1px solid var(--line-2); border-left: 4px solid var(--hl-line); border-radius: 12px;
+  background: var(--paper); box-shadow: var(--shadow-1); text-align: left;
+}
+.cmp-home:hover { background: var(--paper-2); box-shadow: var(--shadow-2) }
+.cmp-home > .i:first-child { width: 28px; height: 28px; color: var(--hl-ink) }
+.cmp-home > .i:last-child { margin-left: auto }
+.cmp-home strong, .cmp-home small { display: block }
+.cmp-home strong { font: 700 20px var(--serif) }
+.cmp-home small { color: var(--ink-2); margin-top: 4px }
+.cmp .pane-in { max-width: 1120px }
+.cmp h1 { margin: 0; font: 700 32px/1.2 var(--serif) }
+.cmp h2, .cmp h3, .cmp-dialog h2, .cmp-dialog h3 { margin: 0 }
+.cmp h2, .cmp-dialog h2 { font: 700 20px/1.45 var(--serif) }
+.cmp-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px }
+.cmp-end { margin-left: auto }
+.cmp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
+.cmp-inputs, .cmp-card { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-1) }
+.cmp-inputs { padding: 22px }
+.cmp-tools { margin-bottom: 20px }
+.cmp-switch { display: inline-flex; gap: 2px; padding: 3px; border-radius: 9px; background: var(--paper-3) }
+.cmp-switch button { padding: 5px 12px; border-radius: 7px; color: var(--ink-2) }
+.cmp-switch button[aria-pressed=true] { background: var(--paper); box-shadow: var(--shadow-1); color: var(--ink); font-weight: 650 }
+.cmp input, .cmp select, .cmp-side textarea {
+  border: 1px solid var(--line-2); border-radius: 7px; padding: 7px 10px; font: inherit; color: var(--ink); background: var(--paper);
+}
+.cmp input::placeholder, .cmp-side textarea::placeholder { color: var(--ink-3) }
+.cmp-question { margin-bottom: 18px }
+.cmp-question input { flex: 1 }
+.cmp-side, .cmp-answer { padding: 14px 16px; border-radius: 10px; border: 1px solid var(--line); background: var(--paper-2) }
+.cmp-side h3, .cmp-position > strong { font: 700 18px/1.4 var(--serif) }
+.cmp-side .cmp-row { justify-content: space-between }
+.cmp-side textarea { display: block; resize: vertical; margin-top: 10px; width: 100%; height: 165px; min-height: 90px; line-height: 1.75 }
+.cmp-provider { display: flex; gap: 8px; align-items: center; margin-top: 8px }
+.cmp-provider input { min-width: 0; flex: 1 }
+.cmp-answer p, .cmp-picked { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.7 }
+.cmp-answers { margin-bottom: 18px }
+.cmp-answers > button { margin-top: 10px }
+.cmp-answer button[aria-pressed=true], .cmp-bookmark[aria-pressed=true] { background: var(--hl-soft); color: var(--hl-ink) }
+.cmp-demo { margin-bottom: 12px }
+.cmp-run { margin-top: 18px }
+.cmp-run span, .cmp-gap, .cmp-why, .cmp-status { color: var(--ink-2) }
+.cmp-error, .cmp-stale { color: var(--gap); background: var(--gap-bg); border-radius: 6px; padding: 7px 10px }
+.cmp-stale { padding: 2px 8px; font-size: 12px }
+.cmp-results { margin-top: 28px; scroll-margin-top: 12px }
+.cmp-results > .muted { margin: 5px 0 12px }
+.cmp-cards { display: grid; gap: 12px }
+.cmp-card { position: relative }
+.cmp-read { display: block; width: 100%; padding: 19px 22px 15px; text-align: left; border-radius: inherit; overflow-wrap: anywhere }
+.cmp-read:hover { box-shadow: inset 0 0 0 1px var(--line-2) }
+.cmp-read > .cmp-row { padding-right: 36px }
+.cmp-issue { font: 700 18px/1.5 var(--serif) }
+.cmp-relation, .cmp-status { font-size: 12px; font-weight: 600 }
+.cmp-relation { padding: 2px 8px; border-radius: 5px }
+.cmp-relation.agree { color: var(--ok); background: var(--ok-bg) }
+.cmp-relation.different_conditions { color: var(--wait); background: var(--wait-bg) }
+.cmp-relation.same_condition_conflict { color: var(--bad); background: var(--bad-bg) }
+.cmp-relation.insufficient { color: var(--none); background: var(--none-bg) }
+.cmp-why, .cmp-gap, .cmp-caution { display: block; margin-top: 6px }
+.cmp-position { display: grid; align-content: start; gap: 4px; margin: 12px 0 3px; padding-left: 12px; border-left: 2px solid var(--line-2); color: var(--ink-2) }
+.cmp-claim { font-weight: 600; color: var(--ink) }
+.cmp-read-link { display: flex; align-items: center; gap: 3px; margin-top: 10px; font-size: 12px; color: var(--ink-2) }
+.cmp-bookmark { position: absolute; top: 12px; right: 14px }
+.cmp-subdued { border-style: dashed; background: var(--paper-2); box-shadow: none }
+.cmp-subdued .cmp-issue, .cmp-subdued .cmp-claim { font-weight: 500; color: var(--ink-2) }
+.cmp-subdued .cmp-relation { background: transparent; border: 1px solid var(--line-2) }
+.cmp-caution { color: var(--gap) }
+.cmp-dialog {
+  position: fixed; color: var(--ink); background: var(--paper); padding: 0; border: 1px solid var(--line-2);
+  border-radius: 14px; box-shadow: var(--shadow-3); overflow: hidden;
+}
+.cmp-dialog[open] { display: flex; flex-direction: column }
+.cmp-dialog::backdrop { background: var(--scrim) }
+.cmp-drawer { inset: 58px 12px 40px auto; margin: 0; width: min(450px, 92vw); height: calc(100% - 98px) }
+.cmp-wide { width: min(1120px, 94vw); max-height: 82vh }
+.cmp-dialog .nb-h { flex: none; align-items: center; justify-content: space-between }
+.cmp-dialog .nb-b { min-height: 0; flex: 1 }
+.cmp-dialog .cmp-error, .cmp-notice { margin: 8px 14px; overflow-wrap: anywhere }
+.cmp-dialog .nb-item { overflow-wrap: anywhere }
+.cmp-history-open { display: grid; gap: 5px; text-align: left; width: 100%; padding: 6px 0 }
+.cmp-history-open span, .cmp-reader small { color: var(--ink-2); font-size: 12px }
+.cmp-reading { min-height: 0; padding: 16px; background: var(--paper-2) }
+.cmp-reader { display: flex; flex-direction: column; min-width: 0; min-height: 0; gap: 6px }
+.cmp-pages { min-height: 0; max-height: 58vh }
+.cmp-pages .page { padding: 20px 24px; box-shadow: none; border: 1px solid var(--line); overflow-wrap: anywhere }
+.cmp-pages .blk { margin-bottom: 6px }
+/* 0.5.0 competition home: answer comparison leads, the graph workbench follows as a secondary block */
+.pj-hero .cmp-home { margin: 24px 0 0 }
+.pj-bench { margin: 34px 0 6px; padding-top: 20px; border-top: 1px solid var(--line); font: 650 15px/1.5 var(--sans); color: var(--ink-2) }
+.pj-hero .pj-bench-d { font-size: 13px; line-height: 1.7; color: var(--ink-3) }
+.pj-hero .pj-drop { margin-top: 14px; padding: 14px 18px; box-shadow: inset 0 0 0 1px var(--line), var(--shadow-1) }

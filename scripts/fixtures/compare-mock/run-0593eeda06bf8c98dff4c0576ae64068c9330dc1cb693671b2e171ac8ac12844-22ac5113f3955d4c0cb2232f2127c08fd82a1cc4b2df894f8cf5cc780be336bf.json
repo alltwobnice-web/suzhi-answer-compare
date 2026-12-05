@@ -1,0 +1,162 @@
+{
+  "contract": "suzhi-compare/1",
+  "key": "7605ec5bc28dfdbf3a3b3603abadd2db39b8692c66e450acfb8ee2c97a410809",
+  "createdAt": "2026-12-01T12:00:00Z",
+  "cached": false,
+  "a": {
+    "kind": "self_written",
+    "fingerprint": "0593eeda06bf8c98dff4c0576ae64068c9330dc1cb693671b2e171ac8ac12844"
+  },
+  "b": {
+    "kind": "self_written",
+    "fingerprint": "22ac5113f3955d4c0cb2232f2127c08fd82a1cc4b2df894f8cf5cc780be336bf"
+  },
+  "model": {
+    "provider": "glm",
+    "id": "离线夹具",
+    "version": "mock-2026-12-01"
+  },
+  "configVersion": "mock-1",
+  "cards": [
+    {
+      "id": "c1",
+      "issue": "什么时候开始做项目？",
+      "relation": "different_conditions",
+      "why": "两人给出的学习顺序针对不同起点。",
+      "a": {
+        "addressed": true,
+        "claim": "先练排错，再开始项目。",
+        "scope": [
+          "零基础新生"
+        ],
+        "conditions": [
+          "能读懂报错"
+        ],
+        "quotes": [
+          {
+            "side": "A",
+            "para": 1,
+            "start": 9,
+            "end": 22,
+            "text": "先练到能读懂报错，再做项目"
+          }
+        ]
+      },
+      "b": {
+        "addressed": true,
+        "claim": "用小项目找出短板。",
+        "scope": [
+          "已有基础的人"
+        ],
+        "conditions": [
+          "掌握基本控制流和数据结构"
+        ],
+        "quotes": [
+          {
+            "side": "B",
+            "para": 1,
+            "start": 10,
+            "end": 22,
+            "text": "做一个小项目最能发现短板"
+          }
+        ]
+      },
+      "gaps": [],
+      "status": "verified"
+    },
+    {
+      "id": "c2",
+      "issue": "练习如何暴露薄弱点？",
+      "relation": "agree",
+      "why": "双方都提到从练习中发现问题。",
+      "a": {
+        "addressed": true,
+        "claim": "练习时主动观察报错。",
+        "scope": [
+          "新生"
+        ],
+        "conditions": [],
+        "quotes": [
+          {
+            "side": "A",
+            "para": 2,
+            "start": 24,
+            "end": 31,
+            "text": "故意漏写个括号"
+          }
+        ]
+      },
+      "b": {
+        "addressed": true,
+        "claim": "用小项目找出短板。",
+        "scope": [
+          "已有基础的人"
+        ],
+        "conditions": [
+          "掌握基本控制流和数据结构"
+        ],
+        "quotes": [
+          {
+            "side": "B",
+            "para": 1,
+            "start": 10,
+            "end": 22,
+            "text": "做一个小项目最能发现短板"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "side": "B",
+          "code": "quote_not_found",
+          "detail": "乙的一处补充引文没有找到。"
+        }
+      ],
+      "status": "partial"
+    },
+    {
+      "id": "c3",
+      "issue": "练习要持续多久？",
+      "relation": "different_conditions",
+      "why": "乙的时长依据仍需核对。",
+      "a": {
+        "addressed": true,
+        "claim": "先练排错，再开始项目。",
+        "scope": [
+          "零基础新生"
+        ],
+        "conditions": [
+          "能读懂报错"
+        ],
+        "quotes": [
+          {
+            "side": "A",
+            "para": 1,
+            "start": 9,
+            "end": 22,
+            "text": "先练到能读懂报错，再做项目"
+          }
+        ]
+      },
+      "b": {
+        "addressed": true,
+        "claim": "用小项目找出短板。",
+        "scope": [
+          "已有基础的人"
+        ],
+        "conditions": [
+          "掌握基本控制流和数据结构"
+        ],
+        "quotes": []
+      },
+      "gaps": [
+        {
+          "side": "B",
+          "code": "no_quote",
+          "detail": "乙侧没有可核对的时长引文。"
+        }
+      ],
+      "status": "unverified"
+    }
+  ]
+}

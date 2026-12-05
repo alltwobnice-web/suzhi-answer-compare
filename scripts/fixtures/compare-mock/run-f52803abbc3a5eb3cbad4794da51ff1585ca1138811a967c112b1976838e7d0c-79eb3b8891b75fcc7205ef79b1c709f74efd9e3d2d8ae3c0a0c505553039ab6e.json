@@ -1,0 +1,68 @@
+{
+  "contract": "suzhi-compare/1",
+  "key": "32f70470bc61b5cf8486eab3cad0387823ff48699a7332943a08cfeaf74f80ba",
+  "createdAt": "2026-12-01T12:00:00Z",
+  "cached": false,
+  "a": {
+    "kind": "zhihu_summary",
+    "fingerprint": "f52803abbc3a5eb3cbad4794da51ff1585ca1138811a967c112b1976838e7d0c",
+    "answerId": "101",
+    "questionUrl": "https://www.zhihu.com/question/42",
+    "url": "https://www.zhihu.com/question/42/answer/101"
+  },
+  "b": {
+    "kind": "zhihu_summary",
+    "fingerprint": "79eb3b8891b75fcc7205ef79b1c709f74efd9e3d2d8ae3c0a0c505553039ab6e",
+    "answerId": "102",
+    "questionUrl": "https://www.zhihu.com/question/42",
+    "url": "https://www.zhihu.com/question/42/answer/102"
+  },
+  "model": {
+    "provider": "glm",
+    "id": "离线夹具",
+    "version": "mock-2026-12-01"
+  },
+  "configVersion": "mock-1",
+  "cards": [
+    {
+      "id": "c1",
+      "issue": "什么时候开始做项目？",
+      "relation": "different_conditions",
+      "why": "两人给出的学习顺序针对不同起点。",
+      "a": {
+        "addressed": true,
+        "claim": "先练排错。",
+        "scope": [],
+        "conditions": [],
+        "quotes": [
+          {
+            "side": "A",
+            "para": 0,
+            "start": 1,
+            "end": 9,
+            "text": "练习辨认报错提示"
+          }
+        ]
+      },
+      "b": {
+        "addressed": true,
+        "claim": "通过项目检查理解。",
+        "scope": [
+          "有语法基础的人"
+        ],
+        "conditions": [],
+        "quotes": [
+          {
+            "side": "B",
+            "para": 0,
+            "start": 10,
+            "end": 18,
+            "text": "用小项目检查理解"
+          }
+        ]
+      },
+      "gaps": [],
+      "status": "verified"
+    }
+  ]
+}

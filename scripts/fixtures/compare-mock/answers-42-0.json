@@ -1,0 +1,29 @@
+{
+  "questionUrl": "https://www.zhihu.com/question/42",
+  "items": [
+    {
+      "kind": "zhihu_summary",
+      "answerId": "101",
+      "questionUrl": "https://www.zhihu.com/question/42",
+      "fetchedAt": "2026-12-01T12:00:00Z",
+      "url": "https://www.zhihu.com/question/42/answer/101",
+      "paragraphs": [
+        "先练习辨认报错提示，再做独立项目。"
+      ],
+      "fingerprint": "f52803abbc3a5eb3cbad4794da51ff1585ca1138811a967c112b1976838e7d0c"
+    },
+    {
+      "kind": "zhihu_summary",
+      "answerId": "102",
+      "questionUrl": "https://www.zhihu.com/question/42",
+      "fetchedAt": "2026-12-01T12:00:00Z",
+      "url": "https://www.zhihu.com/question/42/answer/102",
+      "paragraphs": [
+        "已有语法基础时，可以用小项目检查理解。"
+      ],
+      "fingerprint": "79eb3b8891b75fcc7205ef79b1c709f74efd9e3d2d8ae3c0a0c505553039ab6e"
+    }
+  ],
+  "nextOffset": 2,
+  "isEnd": false
+}
